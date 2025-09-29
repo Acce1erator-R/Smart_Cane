@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base 8dp Grid System -->
+    <dimen name="spacing_micro">4dp</dimen>
+    <dimen name="spacing_small">8dp</dimen>
+    <dimen name="spacing_medium">16dp</dimen>
+    <dimen name="spacing_large">24dp</dimen>
+    <dimen name="spacing_extra_large">32dp</dimen>
+    <dimen name="spacing_huge">48dp</dimen>
+    
+    <!-- Card and Container Padding -->
+    <dimen name="card_padding">16dp</dimen>
+    <dimen name="card_margin">8dp</dimen>
+    <dimen name="container_padding">16dp</dimen>
+    <dimen name="screen_padding">16dp</dimen>
+    
+    <!-- Text Sizes (converted from pt to sp) -->
+    <dimen name="text_size_heading_large">27sp</dimen> <!-- 20pt -->
+    <dimen name="text_size_heading_medium">24sp</dimen> <!-- 18pt -->
+    <dimen name="text_size_body_large">21sp</dimen> <!-- 16pt -->
+    <dimen name="text_size_body">19sp</dimen> <!-- 14pt -->
+    <dimen name="text_size_caption">16sp</dimen> <!-- 12pt -->
+    
+    <!-- Border Radius -->
+    <dimen name="radius_small">4dp</dimen>
+    <dimen name="radius_medium">8dp</dimen>
+    <dimen name="radius_large">10dp</dimen>
+    <dimen name="radius_extra_large">16dp</dimen>
+    
+    <!-- Button Heights -->
+    <dimen name="button_height_small">32dp</dimen>
+    <dimen name="button_height_medium">48dp</dimen>
+    <dimen name="button_height_large">56dp</dimen>
+    
+    <!-- Input Field Heights -->
+    <dimen name="input_height">48dp</dimen>
+    <dimen name="input_height_large">56dp</dimen>
+    
+    <!-- Icon Sizes -->
+    <dimen name="icon_size_small">16dp</dimen>
+    <dimen name="icon_size_medium">24dp</dimen>
+    <dimen name="icon_size_large">32dp</dimen>
+    <dimen name="icon_size_extra_large">48dp</dimen>
+    
+    <!-- SOS FAB Size -->
+    <dimen name="sos_fab_size">64dp</dimen>
+    <dimen name="sos_fab_margin">16dp</dimen>
+    
+    <!-- Status Indicator Size -->
+    <dimen name="status_indicator_size">12dp</dimen>
+    
+    <!-- Language Switch Dimensions -->
+    <dimen name="language_switch_width">120dp</dimen>
+    <dimen name="language_switch_height">48dp</dimen>
+    
+    <!-- Card Elevation -->
+    <dimen name="card_elevation">4dp</dimen>
+    <dimen name="card_elevation_pressed">8dp</dimen>
+    
+    <!-- Divider Height -->
+    <dimen name="divider_height">1dp</dimen>
+    
+    <!-- Bottom Sheet Radius -->
+    <dimen name="bottom_sheet_radius">16dp</dimen>
+    
+    <!-- Progress Bar Height -->
+    <dimen name="progress_bar_height">4dp</dimen>
+    <dimen name="progress_bar_thick_height">8dp</dimen>
+</resources>

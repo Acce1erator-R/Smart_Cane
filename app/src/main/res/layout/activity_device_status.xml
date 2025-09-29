@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    tools:context=".ui.activities.DeviceStatusActivity">
+
+    <!-- Toolbar -->
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@color/surface"
+            app:navigationIcon="@drawable/ic_arrow_back"
+            app:title="@string/device_status" />
+
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <!-- Main Content -->
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/container_padding">
+
+            <!-- 3D Cane Model Container -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="300dp"
+                android:layout_marginBottom="@dimen/spacing_large"
+                style="@style/Widget.SmartCane.CardView">
+
+                <FrameLayout
+                    android:id="@+id/cane_model_container"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/map_container_background">
+
+                    <!-- 3D Model Placeholder -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:padding="@dimen/spacing_large">
+
+                        <ImageView
+                            android:layout_width="120dp"
+                            android:layout_height="200dp"
+                            android:layout_marginBottom="@dimen/spacing_medium"
+                            android:src="@drawable/ic_app_logo"
+                            android:scaleType="centerInside" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="3D 手杖模型"
+                            android:textAppearance="@style/TextAppearance.SmartCane.Body1"
+                            android:layout_marginBottom="@dimen/spacing_small" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="触摸旋转查看传感器状态"
+                            android:textAppearance="@style/TextAppearance.SmartCane.Body2"
+                            android:gravity="center" />
+
+                        <!-- Sensor Indicators on Model -->
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:layout_marginTop="@dimen/spacing_medium">
+
+                            <View
+                                android:layout_width="@dimen/status_indicator_size"
+                                android:layout_height="@dimen/status_indicator_size"
+                                android:layout_marginEnd="@dimen/spacing_small"
+                                android:background="@drawable/status_indicator_success" />
+
+                            <View
+                                android:layout_width="@dimen/status_indicator_size"
+                                android:layout_height="@dimen/status_indicator_size"
+                                android:layout_marginEnd="@dimen/spacing_small"
+                                android:background="@drawable/status_indicator_success" />
+
+                            <View
+                                android:layout_width="@dimen/status_indicator_size"
+                                android:layout_height="@dimen/status_indicator_size"
+                                android:layout_marginEnd="@dimen/spacing_small"
+                                android:background="@drawable/status_indicator_warning" />
+
+                            <View
+                                android:layout_width="@dimen/status_indicator_size"
+                                android:layout_height="@dimen/status_indicator_size"
+                                android:background="@drawable/status_indicator_success" />
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                </FrameLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Device Info Card -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/spacing_large"
+                style="@style/Widget.SmartCane.CardView">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/card_padding">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="设备信息"
+                        android:textAppearance="@style/TextAppearance.SmartCane.Headline2"
+                        android:layout_marginBottom="@dimen/spacing_medium" />
+
+                    <!-- Device Name -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginBottom="@dimen/spacing_small">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="设备名称:"
+                            android:textAppearance="@style/TextAppearance.SmartCane.Body1" />
+
+                        <TextView
+                            android:id="@+id/tv_device_name"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Smart Cane v2.1"
+                            android:textAppearance="@style/TextAppearance.SmartCane.Body1"
+                            android:textColor="@color/primary" />
+
+                    </LinearLayout>
+
+                    <!-- Battery Level -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_marginBottom="@dimen/spacing_medium">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="@string/battery_level"
+                            android:textAppearance="@style/TextAppearance.SmartCane.Body1" />
+
+                        <TextView
+                            android:id="@+id/tv_battery_level"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="85%"
+                            android:textAppearance="@style/TextAppearance.SmartCane.Body1"
+                            android:textColor="@color/success"
+                            android:layout_marginEnd="@dimen/spacing_small" />
+
+                        <ProgressBar
+                            android:id="@+id/progress_battery"
+                            style="?android:attr/progressBarStyleHorizontal"
+                            android:layout_width="100dp"
+                            android:layout_height="@dimen/progress_bar_height"
+                            android:max="100"
+                            android:progress="85" />
+
+                    </LinearLayout>
+
+                    <!-- Connection Status -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_marginBottom="@dimen/spacing_small">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="连接状态:"
+                            android:textAppearance="@style/TextAppearance.SmartCane.Body1" />
+
+                        <View
+                            android:layout_width="@dimen/status_indicator_size"
+                            android:layout_height="@dimen/status_indicator_size"
+                            android:layout_marginEnd="@dimen/spacing_small"
+                            android:background="@drawable/status_indicator_success" />
+
+                        <TextView
+                            android:id="@+id/tv_connection_status"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/connected"
+                            android:textAppearance="@style/TextAppearance.SmartCane.Body1"
+                            android:textColor="@color/success" />
+
+                    </LinearLayout>
+
+                    <!-- Firmware Version -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginBottom="@dimen/spacing_small">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="固件版本:"
+                            android:textAppearance="@style/TextAppearance.SmartCane.Body1" />
+
+                        <TextView
+                            android:id="@+id/tv_firmware_version"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="v1.2.3"
+                            android:textAppearance="@style/TextAppearance.SmartCane.Body1" />
+
+                    </LinearLayout>
+
+                    <!-- Last Sync -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="最后同步:"
+                            android:textAppearance="@style/TextAppearance.SmartCane.Body1" />
+
+                        <TextView
+                            android:id="@+id/tv_last_sync"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="2分钟前"
+                            android:textAppearance="@style/TextAppearance.SmartCane.Body1"
+                            android:textColor="@color/on_surface_variant" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Control Buttons -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="@dimen/spacing_large">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_refresh_status"
+                    style="@style/Widget.SmartCane.Button"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="@dimen/spacing_small"
+                    android:text="刷新状态" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_calibrate_sensors"
+                    style="@style/Widget.SmartCane.Button.Outlined"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginHorizontal="@dimen/spacing_small"
+                    android:text="校准传感器" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_run_diagnostics"
+                    style="@style/Widget.SmartCane.Button.Outlined"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="@dimen/spacing_small"
+                    android:text="运行诊断" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

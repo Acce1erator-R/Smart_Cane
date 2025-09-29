@@ -1,0 +1,16 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+
+    <!-- 定义 thumb 大小 -->
+    <size
+        android:width="20dp"
+        android:height="20dp" />
+
+    <!-- 内部填充白色 -->
+    <solid android:color="#FFFFFF" />
+
+    <!-- 蓝色边框（2dp宽度） -->
+    <stroke
+        android:width="1dp"
+        android:color="@color/primary" />
+</shape>

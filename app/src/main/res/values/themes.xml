@@ -1,0 +1,167 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.SmartCaneGuardian" parent="Theme.Material3.DayNight">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_variant</item>
+        <item name="colorOnPrimary">@color/primary_foreground</item>
+        
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/primary</item>
+        <item name="colorSecondaryVariant">@color/primary_variant</item>
+        <item name="colorOnSecondary">@color/primary_foreground</item>
+        
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">@color/status_bar</item>
+        <item name="android:windowLightStatusBar">false</item>
+        
+        <!-- Background colors -->
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnBackground">@color/on_background</item>
+        <item name="colorOnSurface">@color/on_surface</item>
+        
+        <!-- Error colors -->
+        <item name="colorError">@color/danger</item>
+        <item name="colorOnError">@color/danger_foreground</item>
+        
+        <!-- Text appearances -->
+        <item name="textAppearanceHeadline1">@style/TextAppearance.SmartCane.Headline1</item>
+        <item name="textAppearanceHeadline2">@style/TextAppearance.SmartCane.Headline2</item>
+        <item name="textAppearanceBody1">@style/TextAppearance.SmartCane.Body1</item>
+        <item name="textAppearanceBody2">@style/TextAppearance.SmartCane.Body2</item>
+        <item name="textAppearanceButton">@style/TextAppearance.SmartCane.Button</item>
+        
+        <!-- Card style -->
+        <item name="materialCardViewStyle">@style/Widget.SmartCane.CardView</item>
+        
+        <!-- Button styles -->
+        <item name="materialButtonStyle">@style/Widget.SmartCane.Button</item>
+        
+        <!-- FAB style -->
+        <item name="floatingActionButtonStyle">@style/Widget.SmartCane.FloatingActionButton</item>
+        
+        <!-- Enable window content transitions -->
+        <item name="android:windowContentTransitions">true</item>
+    </style>
+
+    <!-- No Action Bar theme for splash and full-screen activities -->
+    <style name="Theme.SmartCaneGuardian.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <item name="android:windowFullscreen">false</item>
+    </style>
+
+    <!-- Text Appearances -->
+    <style name="TextAppearance.SmartCane.Headline1" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="android:textSize">@dimen/text_size_heading_large</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/on_background</item>
+    </style>
+
+    <style name="TextAppearance.SmartCane.Headline2" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:textSize">@dimen/text_size_heading_medium</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/on_background</item>
+    </style>
+
+    <style name="TextAppearance.SmartCane.Body1" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:textSize">@dimen/text_size_body_large</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textColor">@color/on_background</item>
+    </style>
+
+    <style name="TextAppearance.SmartCane.Body2" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">@dimen/text_size_body</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textColor">@color/on_surface_variant</item>
+    </style>
+
+    <style name="TextAppearance.SmartCane.Button" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:textSize">@dimen/text_size_body_large</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <!-- Widget Styles -->
+    <style name="Widget.SmartCane.CardView" parent="Widget.Material3.CardView.Elevated">
+        <!-- 大圆角半径（建议16-24dp） -->
+        <item name="cardCornerRadius">20dp</item>
+
+        <!-- 完全移除阴影 -->
+        <item name="cardElevation">0dp</item>
+        <item name="android:elevation">0dp</item>
+
+        <!-- 白色背景 -->
+        <item name="cardBackgroundColor">@android:color/white</item>
+
+        <!-- 浅灰色边框 -->
+        <item name="strokeColor">#E1E1E1</item>  <!-- 浅灰色 -->
+        <item name="strokeWidth">1dp</item>       <!-- 边框宽度 -->
+    </style>
+
+    <style name="Widget.SmartCane.Button" parent="Widget.Material3.Button">
+        <item name="android:minHeight">@dimen/button_height_medium</item>
+        <item name="cornerRadius">@dimen/radius_large</item>
+        <item name="android:textAppearance">@style/TextAppearance.SmartCane.Button</item>
+    </style>
+
+    <style name="Widget.SmartCane.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">@dimen/button_height_medium</item>
+        <item name="cornerRadius">@dimen/radius_large</item>
+        <item name="android:textAppearance">@style/TextAppearance.SmartCane.Button</item>
+        <item name="strokeColor">#E1E1E1</item>
+    </style>
+
+    <style name="Widget.SmartCane.FloatingActionButton" parent="Widget.Material3.FloatingActionButton.Primary">
+        <item name="fabSize">normal</item>
+        <item name="android:layout_width">@dimen/sos_fab_size</item>
+        <item name="android:layout_height">@dimen/sos_fab_size</item>
+        <item name="backgroundTint">@color/danger</item>
+    </style>
+
+    <!-- SOS FAB Special Style -->
+    <style name="Widget.SmartCane.FloatingActionButton.SOS">
+        <item name="android:layout_width">@dimen/sos_fab_size</item>
+        <item name="android:layout_height">@dimen/sos_fab_size</item>
+        <item name="fabSize">normal</item>
+        <item name="backgroundTint">@color/danger</item>
+        <item name="tint">@color/danger_foreground</item>
+        <item name="android:layout_margin">@dimen/sos_fab_margin</item>
+    </style>
+
+    <!-- Progress Bar Styles -->
+    <style name="Widget.SmartCane.ProgressBar" parent="Widget.Material3.LinearProgressIndicator">
+        <item name="trackColor">@color/surface_variant</item>
+        <item name="indicatorColor">@color/primary</item>
+        <item name="trackCornerRadius">@dimen/radius_medium</item>
+        <item name="android:minHeight">12dp</item>       <!-- 总高度 -->
+        <item name="trackThickness">4dp</item>           <!-- 轨道粗细 -->
+    </style>
+
+    <!-- Switch Styles -->
+    <style name="Widget.SmartCane.Switch" parent="Widget.Material3.CompoundButton.Switch">
+        <item name="thumbTint">@color/switch_thumb</item>
+        <item name="trackTint">@color/switch_track</item>
+    </style>
+    
+    <!-- Input Field Styles -->
+    <style name="Widget.SmartCane.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">@dimen/radius_large</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/radius_large</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/radius_large</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/radius_large</item>
+        <item name="boxStrokeColor">@color/primary</item>
+    </style>
+
+    <style name="Widget.SmartCane.Button.IconButton.Outlined.Rounded" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">48dp</item>
+        <item name="cornerRadius">12dp</item> <!-- 圆角大小，可调整 -->
+        <item name="android:textAppearance">@style/TextAppearance.SmartCane.Button</item>
+        <item name="strokeColor">#E1E1E1</item> <!-- 浅灰色边框 -->
+        <item name="strokeWidth">1dp</item> <!-- 边框宽度 -->
+        <item name="android:textColor">?attr/colorOnSurface</item> <!-- 文字颜色 -->
+        <item name="iconTint">?attr/colorOnSurface</item> <!-- 图标颜色 -->
+        <item name="android:paddingHorizontal">16dp</item> <!-- 水平内边距 -->
+    </style>
+</resources>
