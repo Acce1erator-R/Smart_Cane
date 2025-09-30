@@ -1,0 +1,78 @@
+[
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-mergeDebugResources-66:\\layout\\activity_hazard_zones.xml",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\layout\\activity_hazard_zones.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-mergeDebugResources-66:\\layout\\activity_alert_detail.xml",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\layout\\activity_alert_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-mergeDebugResources-66:\\layout\\activity_analytics.xml",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\layout\\activity_analytics.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-mergeDebugResources-66:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-mergeDebugResources-66:\\layout\\activity_sos_contacts.xml",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\layout\\activity_sos_contacts.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-mergeDebugResources-66:\\layout\\activity_geofence.xml",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\layout\\activity_geofence.xml"
+    },
+    {
+        "merged": "com.smartcane.guardian.app-mergeDebugResources-66:/layout/activity_analytics.xml",
+        "source": "com.smartcane.guardian.app-main-69:/layout/activity_analytics.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-mergeDebugResources-66:\\layout\\activity_login.xml",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-mergeDebugResources-66:\\layout\\activity_device_status.xml",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\layout\\activity_device_status.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-mergeDebugResources-66:\\layout\\activity_settings.xml",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\layout\\activity_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-mergeDebugResources-66:\\layout\\activity_decision_log.xml",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\layout\\activity_decision_log.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-mergeDebugResources-66:\\layout\\activity_model_training.xml",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\layout\\activity_model_training.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-mergeDebugResources-66:\\layout\\activity_route_playback.xml",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\layout\\activity_route_playback.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-mergeDebugResources-66:\\layout\\activity_firmware_update.xml",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\layout\\activity_firmware_update.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-mergeDebugResources-66:\\layout\\activity_signup.xml",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\layout\\activity_signup.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-mergeDebugResources-66:\\layout\\activity_semantic_query.xml",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\layout\\activity_semantic_query.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-mergeDebugResources-66:\\layout\\activity_multi_device.xml",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\layout\\activity_multi_device.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-mergeDebugResources-66:\\layout\\activity_splash.xml",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-mergeDebugResources-66:\\layout\\activity_habit_config.xml",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\layout\\activity_habit_config.xml"
+    }
+]

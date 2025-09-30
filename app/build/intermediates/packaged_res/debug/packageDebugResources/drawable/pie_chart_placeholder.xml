@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp"
+    android:height="80dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Blue slice (70%) -->
+    <path
+        android:fillColor="@color/primary"
+        android:pathData="M 50,50
+                   L 50,0
+                   A 50,50 0 1,1 50,100
+                   L 50,50 Z" />
+
+    <!-- Red slice (30%) -->
+    <path
+        android:fillColor="@color/destructive_dark"
+        android:pathData="M 50,50
+                   L 50,100
+                   A 50,50 0 0,1 50,0
+                   L 50,50 Z" />
+</vector>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Extended color values not in the base colors.xml -->
+    <color name="primary_alpha_5">#0D5D9CEC</color> <!-- 5% opacity primary -->
+    <color name="destructive_dark">#D32F2F</color>
+    <color name="warning_background">#FFF3E0</color>
+    
+    <!-- System status bar colors -->
+    <color name="status_bar_color">@color/background</color>
+    <color name="navigation_bar_color">@color/background</color>
+
+    <color name="icon_warning">#FF9800</color>
+    <color name="icon_good">#4CAF50</color>
+    <color name="on_warning">#FFFFFF</color>
+    <color name="on_success">#FFFFFF</color>
+</resources>

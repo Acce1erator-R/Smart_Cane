@@ -1,0 +1,44 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+  
+  <!-- Background Circle -->
+  <circle
+      cx="60"
+      cy="60"
+      r="55"
+      fill="@color/primary"/>
+  
+  <!-- Cane Icon -->
+  <path
+      android:fillColor="@color/primary_foreground"
+      android:pathData="M40,30 L45,30 L45,85 L40,85 Z"/>
+  
+  <!-- Handle -->
+  <path
+      android:fillColor="@color/primary_foreground"
+      android:pathData="M35,25 Q40,20 45,25 L45,35 Q40,30 35,35 Z"/>
+  
+  <!-- Sensor Dots -->
+  <circle cx="42.5" cy="40" r="2" fill="@color/success"/>
+  <circle cx="42.5" cy="50" r="2" fill="@color/success"/>
+  <circle cx="42.5" cy="60" r="2" fill="@color/warning"/>
+  <circle cx="42.5" cy="70" r="2" fill="@color/success"/>
+  
+  <!-- Navigation Waves -->
+  <path
+      android:strokeColor="@color/primary_foreground"
+      android:strokeWidth="2"
+      android:pathData="M55,45 Q65,40 75,45"/>
+  <path
+      android:strokeColor="@color/primary_foreground"
+      android:strokeWidth="2"
+      android:pathData="M55,55 Q70,50 85,55"/>
+  <path
+      android:strokeColor="@color/primary_foreground"
+      android:strokeWidth="2"
+      android:pathData="M55,65 Q65,60 75,65"/>
+      
+</vector>

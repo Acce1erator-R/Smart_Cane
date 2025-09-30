@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Smart Cane Guardian Brand Colors -->
+    <color name="primary">#5D9CEC</color>
+    <color name="primary_variant">#4A8ADA</color>
+    <color name="primary_foreground">#FFFFFF</color>
+    
+    <!-- Semantic Colors -->
+    <color name="danger">#EB4D4B</color>
+    <color name="danger_foreground">#FFFFFF</color>
+    <color name="success">#48CFAD</color>
+    <color name="success_foreground">#FFFFFF</color>
+    <color name="warning">#FFA726</color>
+    <color name="warning_foreground">#FFFFFF</color>
+    
+    <!-- Base Colors -->
+    <color name="background">#FFFFFF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F3F3F5</color>
+    <color name="on_background">#252525</color>
+    <color name="on_surface">#252525</color>
+    <color name="on_surface_variant">#717182</color>
+    
+    <!-- UI Element Colors -->
+    <color name="card_background">#FFFFFF</color>
+    <color name="input_background">#F3F3F5</color>
+    <color name="border">#1A000000</color>
+    <color name="divider">#E0E0E0</color>
+    
+    <!-- Status Bar and System UI -->
+    <color name="status_bar">#000000</color>
+    <color name="status_bar_light">#FFFFFF</color>
+    
+    <!-- SOS Gradient Colors -->
+    <color name="sos_gradient_start">#FF6B6B</color>
+    <color name="sos_gradient_end">#FF4757</color>
+    
+    <!-- Chart Colors -->
+    <color name="chart_1">#5D9CEC</color>
+    <color name="chart_2">#48CFAD</color>
+    <color name="chart_3">#FFA726</color>
+    <color name="chart_4">#AB47BC</color>
+    <color name="chart_5">#26A69A</color>
+    
+    <!-- Map Colors -->
+    <color name="hazard_pin">#EB4D4B</color>
+    <color name="vehicle_arc">#FFA726</color>
+    <color name="safe_zone">#48CFAD</color>
+    
+    <!-- Switch and Toggle Colors -->
+    <color name="switch_track">#CBCED4</color>
+    <color name="switch_thumb">#FFFFFF</color>
+</resources>

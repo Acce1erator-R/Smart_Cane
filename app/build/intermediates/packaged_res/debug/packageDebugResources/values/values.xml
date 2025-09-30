@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#FFFFFF</color>
+    <color name="border">#1A000000</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="chart_1">#5D9CEC</color>
+    <color name="chart_2">#48CFAD</color>
+    <color name="chart_3">#FFA726</color>
+    <color name="chart_4">#AB47BC</color>
+    <color name="chart_5">#26A69A</color>
+    <color name="danger">#EB4D4B</color>
+    <color name="danger_foreground">#FFFFFF</color>
+    <color name="destructive_dark">#D32F2F</color>
+    <color name="divider">#E0E0E0</color>
+    <color name="hazard_pin">#EB4D4B</color>
+    <color name="icon_good">#4CAF50</color>
+    <color name="icon_warning">#FF9800</color>
+    <color name="input_background">#F3F3F5</color>
+    <color name="navigation_bar_color">@color/background</color>
+    <color name="on_background">#252525</color>
+    <color name="on_success">#FFFFFF</color>
+    <color name="on_surface">#252525</color>
+    <color name="on_surface_variant">#717182</color>
+    <color name="on_warning">#FFFFFF</color>
+    <color name="primary">#5D9CEC</color>
+    <color name="primary_alpha_5">#0D5D9CEC</color>
+    <color name="primary_foreground">#FFFFFF</color>
+    <color name="primary_variant">#4A8ADA</color>
+    <color name="safe_zone">#48CFAD</color>
+    <color name="sos_gradient_end">#FF4757</color>
+    <color name="sos_gradient_start">#FF6B6B</color>
+    <color name="status_bar">#000000</color>
+    <color name="status_bar_color">@color/background</color>
+    <color name="status_bar_light">#FFFFFF</color>
+    <color name="success">#48CFAD</color>
+    <color name="success_foreground">#FFFFFF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F3F3F5</color>
+    <color name="switch_thumb">#FFFFFF</color>
+    <color name="switch_track">#CBCED4</color>
+    <color name="vehicle_arc">#FFA726</color>
+    <color name="warning">#FFA726</color>
+    <color name="warning_background">#FFF3E0</color>
+    <color name="warning_foreground">#FFFFFF</color>
+    <dimen name="bottom_sheet_radius">16dp</dimen>
+    <dimen name="button_height_large">56dp</dimen>
+    <dimen name="button_height_medium">48dp</dimen>
+    <dimen name="button_height_small">32dp</dimen>
+    <dimen name="card_elevation">4dp</dimen>
+    <dimen name="card_elevation_pressed">8dp</dimen>
+    <dimen name="card_margin">8dp</dimen>
+    <dimen name="card_padding">16dp</dimen>
+    <dimen name="container_padding">16dp</dimen>
+    <dimen name="divider_height">1dp</dimen>
+    <dimen name="icon_size_extra_large">48dp</dimen>
+    <dimen name="icon_size_large">32dp</dimen>
+    <dimen name="icon_size_medium">24dp</dimen>
+    <dimen name="icon_size_small">16dp</dimen>
+    <dimen name="input_height">48dp</dimen>
+    <dimen name="input_height_large">56dp</dimen>
+    <dimen name="language_switch_height">48dp</dimen>
+    <dimen name="language_switch_width">120dp</dimen>
+    <dimen name="progress_bar_height">4dp</dimen>
+    <dimen name="progress_bar_thick_height">8dp</dimen>
+    <dimen name="radius_extra_large">16dp</dimen>
+    <dimen name="radius_large">10dp</dimen>
+    <dimen name="radius_medium">8dp</dimen>
+    <dimen name="radius_small">4dp</dimen>
+    <dimen name="screen_padding">16dp</dimen>
+    <dimen name="sos_fab_margin">16dp</dimen>
+    <dimen name="sos_fab_size">64dp</dimen>
+    <dimen name="spacing_extra_large">32dp</dimen>
+    <dimen name="spacing_huge">48dp</dimen>
+    <dimen name="spacing_large">24dp</dimen>
+    <dimen name="spacing_medium">16dp</dimen>
+    <dimen name="spacing_micro">4dp</dimen>
+    <dimen name="spacing_small">8dp</dimen>
+    <dimen name="status_indicator_size">12dp</dimen>
+    <dimen name="text_size_body">19sp</dimen>
+    <dimen name="text_size_body_large">21sp</dimen>
+    <dimen name="text_size_caption">16sp</dimen>
+    <dimen name="text_size_heading_large">27sp</dimen>
+    <dimen name="text_size_heading_medium">24sp</dimen>
+    <string name="accessibility">无障碍功能</string>
+    <string name="ai_reasoning">AI推理</string>
+    <string name="alerts">警报</string>
+    <string name="analytics">数据分析</string>
+    <string name="app_name">智能手杖守护者</string>
+    <string name="back">返回</string>
+    <string name="battery_level">电池电量</string>
+    <string name="call_family">联系家人</string>
+    <string name="call_police">报警</string>
+    <string name="cancel">取消</string>
+    <string name="cd_back_button">返回按钮</string>
+    <string name="cd_battery_icon">电池图标</string>
+    <string name="cd_device_status">设备状态指示器</string>
+    <string name="cd_menu_button">菜单按钮</string>
+    <string name="cd_settings_button">设置按钮</string>
+    <string name="cd_signal_icon">信号图标</string>
+    <string name="cd_sos_button">SOS紧急求助按钮</string>
+    <string name="connected">已连接</string>
+    <string name="current_location">当前位置</string>
+    <string name="decision_log">决策日志</string>
+    <string name="delete">删除</string>
+    <string name="destination">目的地</string>
+    <string name="device_status">设备状态</string>
+    <string name="devices">设备</string>
+    <string name="disconnected">已断开</string>
+    <string name="done">完成</string>
+    <string name="edit">编辑</string>
+    <string name="emergency_call">紧急呼叫</string>
+    <string name="error">错误</string>
+    <string name="firmware_update">固件更新</string>
+    <string name="font_size">字体大小</string>
+    <string name="geofence">地理围栏</string>
+    <string name="habit_config">习惯配置</string>
+    <string name="hazard_detected">检测到危险</string>
+    <string name="hazard_zones">危险区域</string>
+    <string name="high_contrast">高对比度</string>
+    <string name="home">主页</string>
+    <string name="home_title">主页</string>
+    <string name="language">语言</string>
+    <string name="language_chinese">中文</string>
+    <string name="language_english">English</string>
+    <string name="language_notice">语言设置将在应用重启后生效</string>
+    <string name="loading">加载中...</string>
+    <string name="login_subtitle">安全登录您的账户</string>
+    <string name="login_title">登录</string>
+    <string name="model_training">模型训练</string>
+    <string name="monitor">监控</string>
+    <string name="monthly_report">月报告</string>
+    <string name="multi_device">多设备管理</string>
+    <string name="navigation_started">导航开始</string>
+    <string name="next">下一步</string>
+    <string name="ok">确定</string>
+    <string name="phone_number">手机号码</string>
+    <string name="profile">个人资料</string>
+    <string name="profile_nav">我的</string>
+    <string name="qq_login">QQ登录</string>
+    <string name="refresh">刷新</string>
+    <string name="reports">报告</string>
+    <string name="retry">重试</string>
+    <string name="route_playback">路线回放</string>
+    <string name="safe_zone">安全区域</string>
+    <string name="save">保存</string>
+    <string name="semantic_query">语义查询</string>
+    <string name="send_code">发送验证码</string>
+    <string name="sensor_status">传感器状态</string>
+    <string name="settings">设置</string>
+    <string name="signup_subtitle">创建新的账户</string>
+    <string name="signup_title">注册</string>
+    <string name="sos_contacts">紧急联系人</string>
+    <string name="status_error">错误</string>
+    <string name="status_normal">正常</string>
+    <string name="status_offline">离线</string>
+    <string name="status_online">在线</string>
+    <string name="status_warning">警告</string>
+    <string name="training_progress">训练进度</string>
+    <string name="user_preferences">用户偏好</string>
+    <string name="verification_code">验证码</string>
+    <string name="vibration_feedback">震动反馈</string>
+    <string name="voice_feedback">语音反馈</string>
+    <string name="wechat_login">微信登录</string>
+    <string name="weekly_report">周报告</string>
+    <string name="welcome_subtitle">为视障人士提供安全导航</string>
+    <string name="welcome_title">欢迎使用智能手杖守护者</string>
+    <style name="TextAppearance.SmartCane.Body1" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:textSize">@dimen/text_size_body_large</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textColor">@color/on_background</item>
+    </style>
+    <style name="TextAppearance.SmartCane.Body2" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">@dimen/text_size_body</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textColor">@color/on_surface_variant</item>
+    </style>
+    <style name="TextAppearance.SmartCane.Button" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:textSize">@dimen/text_size_body_large</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+    <style name="TextAppearance.SmartCane.Headline1" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="android:textSize">@dimen/text_size_heading_large</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/on_background</item>
+    </style>
+    <style name="TextAppearance.SmartCane.Headline2" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:textSize">@dimen/text_size_heading_medium</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/on_background</item>
+    </style>
+    <style name="Theme.SmartCaneGuardian" parent="Theme.Material3.DayNight">
+        
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_variant</item>
+        <item name="colorOnPrimary">@color/primary_foreground</item>
+        
+        
+        <item name="colorSecondary">@color/primary</item>
+        <item name="colorSecondaryVariant">@color/primary_variant</item>
+        <item name="colorOnSecondary">@color/primary_foreground</item>
+        
+        
+        <item name="android:statusBarColor">@color/status_bar</item>
+        <item name="android:windowLightStatusBar">false</item>
+        
+        
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnBackground">@color/on_background</item>
+        <item name="colorOnSurface">@color/on_surface</item>
+        
+        
+        <item name="colorError">@color/danger</item>
+        <item name="colorOnError">@color/danger_foreground</item>
+        
+        
+        <item name="textAppearanceHeadline1">@style/TextAppearance.SmartCane.Headline1</item>
+        <item name="textAppearanceHeadline2">@style/TextAppearance.SmartCane.Headline2</item>
+        <item name="textAppearanceBody1">@style/TextAppearance.SmartCane.Body1</item>
+        <item name="textAppearanceBody2">@style/TextAppearance.SmartCane.Body2</item>
+        <item name="textAppearanceButton">@style/TextAppearance.SmartCane.Button</item>
+        
+        
+        <item name="materialCardViewStyle">@style/Widget.SmartCane.CardView</item>
+        
+        
+        <item name="materialButtonStyle">@style/Widget.SmartCane.Button</item>
+        
+        
+        <item name="floatingActionButtonStyle">@style/Widget.SmartCane.FloatingActionButton</item>
+        
+        
+        <item name="android:windowContentTransitions">true</item>
+    </style>
+    <style name="Theme.SmartCaneGuardian.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <item name="android:windowFullscreen">false</item>
+    </style>
+    <style name="Widget.SmartCane.Button" parent="Widget.Material3.Button">
+        <item name="android:minHeight">@dimen/button_height_medium</item>
+        <item name="cornerRadius">@dimen/radius_large</item>
+        <item name="android:textAppearance">@style/TextAppearance.SmartCane.Button</item>
+    </style>
+    <style name="Widget.SmartCane.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">@dimen/button_height_medium</item>
+        <item name="cornerRadius">@dimen/radius_large</item>
+        <item name="android:textAppearance">@style/TextAppearance.SmartCane.Button</item>
+    </style>
+    <style name="Widget.SmartCane.CardView" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">@dimen/radius_large</item>
+        <item name="cardElevation">@dimen/card_elevation</item>
+        <item name="cardBackgroundColor">@color/card_background</item>
+        <item name="android:layout_margin">@dimen/card_margin</item>
+    </style>
+    <style name="Widget.SmartCane.FloatingActionButton" parent="Widget.Material3.FloatingActionButton.Primary">
+        <item name="fabSize">normal</item>
+        <item name="android:layout_width">@dimen/sos_fab_size</item>
+        <item name="android:layout_height">@dimen/sos_fab_size</item>
+        <item name="backgroundTint">@color/danger</item>
+    </style>
+    <style name="Widget.SmartCane.FloatingActionButton.SOS">
+        <item name="android:layout_width">@dimen/sos_fab_size</item>
+        <item name="android:layout_height">@dimen/sos_fab_size</item>
+        <item name="fabSize">normal</item>
+        <item name="backgroundTint">@color/danger</item>
+        <item name="tint">@color/danger_foreground</item>
+        <item name="android:layout_margin">@dimen/sos_fab_margin</item>
+    </style>
+    <style name="Widget.SmartCane.ProgressBar" parent="Widget.Material3.LinearProgressIndicator">
+        <item name="trackColor">@color/surface_variant</item>
+        <item name="indicatorColor">@color/primary</item>
+        <item name="trackCornerRadius">@dimen/radius_medium</item>
+        <item name="android:minHeight">12dp</item>       
+        <item name="trackThickness">4dp</item>           
+    </style>
+    <style name="Widget.SmartCane.StatusCard" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardElevation">0dp</item>
+        <item name="cardCornerRadius">@dimen/radius_medium</item>
+    </style>
+    <style name="Widget.SmartCane.StatusCard.Good" parent="Widget.SmartCane.StatusCard">
+        <item name="cardBackgroundColor">@color/success</item>
+    </style>
+    <style name="Widget.SmartCane.StatusCard.Warning" parent="Widget.SmartCane.StatusCard">
+        <item name="cardBackgroundColor">@color/warning</item>
+    </style>
+    <style name="Widget.SmartCane.Switch" parent="Widget.Material3.CompoundButton.Switch">
+        <item name="thumbTint">@color/switch_thumb</item>
+        <item name="trackTint">@color/switch_track</item>
+    </style>
+    <style name="Widget.SmartCane.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">@dimen/radius_large</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/radius_large</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/radius_large</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/radius_large</item>
+        <item name="boxStrokeColor">@color/primary</item>
+    </style>
+</resources>

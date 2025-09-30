@@ -1,0 +1,310 @@
+[
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\layout_activity_alert_detail.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\layout\\activity_alert_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\layout_activity_habit_config.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\layout\\activity_habit_config.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_outline_arrow_circle_up.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\outline_arrow_circle_up.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\layout_activity_multi_device.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\layout\\activity_multi_device.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_outline_auto_towing_24.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\outline_auto_towing_24.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\layout_activity_device_status.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\layout\\activity_device_status.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_baseline_gps.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\baseline_gps.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_camera.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\camera.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_ic_microphone.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\ic_microphone.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_ic_globe.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\ic_globe.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_status_indicator_error.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\status_indicator_error.xml"
+    },
+    {
+        "merged": "com.smartcane.guardian.app-debug-67:/layout_activity_analytics.xml.flat",
+        "source": "com.smartcane.guardian.app-main-69:/layout/activity_analytics.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_rounded_red_bg.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\rounded_red_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_ic_notifications.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\ic_notifications.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_map_container_background.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\map_container_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_ic_trash.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\ic_trash.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_back_hand_24.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\back_hand_24.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_pie_chart_placeholder.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\pie_chart_placeholder.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_ic_sos.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\ic_sos.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\color_bottom_nav_item_color.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\color\\bottom_nav_item_color.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\menu_bottom_navigation.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\menu\\bottom_navigation.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\layout_activity_model_training.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\layout\\activity_model_training.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_status_indicator_warning.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\status_indicator_warning.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_splash_gradient_background.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\splash_gradient_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\layout_activity_geofence.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\layout\\activity_geofence.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_ic_arrow_back.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\ic_arrow_back.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_baseline_mic.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\baseline_mic.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\layout_activity_signup.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\layout\\activity_signup.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_ic_refresh.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\ic_refresh.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\layout_activity_sos_contacts.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\layout\\activity_sos_contacts.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\layout_activity_semantic_query.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\layout\\activity_semantic_query.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_language_segmented_background.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\language_segmented_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_ic_navigation.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\ic_navigation.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\layout_activity_hazard_zones.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\layout\\activity_hazard_zones.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_ic_home.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\ic_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_ic_play.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\ic_play.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_ic_check_circle.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\ic_check_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_baseline_access_time.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\baseline_access_time.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\layout_activity_decision_log.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\layout\\activity_decision_log.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_ic_user.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\ic_user.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_ic_settings.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\ic_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_ic_stop.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\ic_stop.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_rounded_square_good.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\rounded_square_good.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_ic_medical.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\ic_medical.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_assist_walker_24.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\assist_walker_24.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_status_indicator_success.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\status_indicator_success.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_ic_alert_triangle.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\ic_alert_triangle.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_ic_add.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\ic_add.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_sos_fab_gradient.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\sos_fab_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_ic_map_pin.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\ic_map_pin.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_baseline_battery_1_bar_24.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\baseline_battery_1_bar_24.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_outline_apps_24.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\outline_apps_24.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_ic_qq.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\ic_qq.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_language_button_selected.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\language_button_selected.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\layout_activity_settings.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\layout\\activity_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_rounded_square_warning.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\rounded_square_warning.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\layout_activity_route_playback.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\layout\\activity_route_playback.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_ic_fire.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\ic_fire.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_outline_alt_route_24.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\outline_alt_route_24.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_ic_wechat.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\ic_wechat.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_ic_app_logo.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\ic_app_logo.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\layout_activity_firmware_update.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\layout\\activity_firmware_update.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_ic_shield.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\ic_shield.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_ic_circle.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\ic_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_ic_smartphone.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\ic_smartphone.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_ic_phone.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\ic_phone.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_outline_add_road_24.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\outline_add_road_24.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_ic_bar_chart.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\ic_bar_chart.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_ic_accessibility.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\ic_accessibility.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_pie_chart_placeholder_2.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\pie_chart_placeholder_2.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_outline_barcode_reader_24.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\outline_barcode_reader_24.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\layout_activity_analytics.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\layout\\activity_analytics.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_language_button_unselected.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\language_button_unselected.xml"
+    },
+    {
+        "merged": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-debug-67:\\drawable_ic_location.xml.flat",
+        "source": "C:\\Users\\27357\\.gradle\\daemon\\8.11.1\\com.smartcane.guardian.app-main-69:\\drawable\\ic_location.xml"
+    }
+]

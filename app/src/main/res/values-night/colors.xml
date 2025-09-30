@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Smart Cane Guardian Brand Colors (same in dark mode) -->
+    <color name="primary">#5D9CEC</color>
+    <color name="primary_variant">#6EAEF5</color>
+    <color name="primary_foreground">#FFFFFF</color>
+    
+    <!-- Semantic Colors (same in dark mode) -->
+    <color name="danger">#EB4D4B</color>
+    <color name="danger_foreground">#FFFFFF</color>
+    <color name="success">#48CFAD</color>
+    <color name="success_foreground">#FFFFFF</color>
+    <color name="warning">#FFA726</color>
+    <color name="warning_foreground">#FFFFFF</color>
+    
+    <!-- Base Colors (Dark Mode) -->
+    <color name="background">#121212</color>
+    <color name="surface">#1E1E1E</color>
+    <color name="surface_variant">#2C2C2C</color>
+    <color name="on_background">#E0E0E0</color>
+    <color name="on_surface">#E0E0E0</color>
+    <color name="on_surface_variant">#A0A0A0</color>
+    
+    <!-- UI Element Colors (Dark Mode) -->
+    <color name="card_background">#1E1E1E</color>
+    <color name="input_background">#2C2C2C</color>
+    <color name="border">#40FFFFFF</color>
+    <color name="divider">#2C2C2C</color>
+    
+    <!-- Status Bar and System UI (Dark Mode) -->
+    <color name="status_bar">#000000</color>
+    <color name="status_bar_light">#1E1E1E</color>
+    
+    <!-- Switch and Toggle Colors (Dark Mode) -->
+    <color name="switch_track">#4A4A4A</color>
+    <color name="switch_thumb">#E0E0E0</color>
+</resources>

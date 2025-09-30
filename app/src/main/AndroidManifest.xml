@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Permissions -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+    <uses-permission android:name="android.permission.SEND_SMS" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+
+    <application
+        android:allowBackup="true"
+
+        android:label="@string/app_name"
+
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SmartCaneGuardian"
+        tools:targetApi="31">
+
+        <!-- Splash Screen (Launcher) -->
+        <activity
+            android:name=".ui.activities.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.SmartCaneGuardian.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Launch & Auth Activities -->
+        <activity
+            android:name=".ui.activities.LoginActivity"
+            android:exported="false"
+            android:theme="@style/Theme.SmartCaneGuardian.NoActionBar" />
+        
+        <activity
+            android:name=".ui.activities.SignupActivity"
+            android:exported="false"
+            android:theme="@style/Theme.SmartCaneGuardian.NoActionBar" />
+
+        <!-- Core Monitoring Activities -->
+        <activity
+            android:name=".ui.activities.MainActivity"
+            android:exported="false"
+            android:theme="@style/Theme.SmartCaneGuardian.NoActionBar" />
+            
+        <activity
+            android:name=".ui.activities.AlertDetailActivity"
+            android:exported="false" />
+            
+        <activity
+            android:name=".ui.activities.RoutePlaybackActivity"
+            android:exported="false" />
+            
+        <activity
+            android:name=".ui.activities.HazardZonesActivity"
+            android:exported="false" />
+            
+        <activity
+            android:name=".ui.activities.SemanticQueryActivity"
+            android:exported="false" />
+
+        <!-- AI Agent Activities -->
+        <activity
+            android:name=".ui.activities.DecisionLogActivity"
+            android:exported="false" />
+            
+        <activity
+            android:name=".ui.activities.ModelTrainingActivity"
+            android:exported="false" />
+            
+        <activity
+            android:name=".ui.activities.HabitConfigActivity"
+            android:exported="false" />
+
+        <!-- Device Management Activities -->
+        <activity
+            android:name=".ui.activities.DeviceStatusActivity"
+            android:exported="false" />
+            
+        <activity
+            android:name=".ui.activities.FirmwareUpdateActivity"
+            android:exported="false" />
+            
+        <activity
+            android:name=".ui.activities.MultiDeviceActivity"
+            android:exported="false" />
+
+        <!-- Emergency & Reports Activities -->
+        <activity
+            android:name=".ui.activities.SOSContactsActivity"
+            android:exported="false" />
+            
+        <activity
+            android:name=".ui.activities.GeofenceActivity"
+            android:exported="false" />
+            
+        <activity
+            android:name=".ui.activities.AnalyticsActivity"
+            android:exported="false" />
+
+        <!-- Profile Activity -->
+        <activity
+            android:name=".ui.activities.SettingsActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>
